@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <title>linkedin-Profile</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
     integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
     crossorigin="anonymous" referrerpolicy="no-referrer" />
@@ -96,21 +96,207 @@
       <!-- Suggested for you -->
 
       <div class="Suggested">
-        <h1>Suggested for you</h1>
-        <p><i class="fa-thin fa-eye"></i> Private to You</p>
+        <div class="Suggested-content">
+          <h1>Suggested for you</h1>
+          <p><i class="fa-solid fa-eye"></i> Private to You</p>
+        </div>
 
         <div class="Suggested-main-box">
+
           <div class="suggest-box">
             <img src="suggion 1.svg">
-            <span>Which industry do you work in?</span>
+            <h6>Which industry do you work in?</h6>
             <p>Members who add an industry receive up to 2.5 times as many profile views.</p>
             <button>Add Industry</button>
+          </div>
+
+          <div class="suggest-box">
+            <img src="suggion 2.svg">
+            <h6 style="margin-top: -54px;">Write a summary to highlight your personality or work experience</h6>
+            <p style="margin-top: -12px;">Members who include a summary receive up to 3.9 times as many profile views
+            </p>
+            <button>Add a Summaary</button>
           </div>
         </div>
       </div>
 
+      <!-- Analytics-->
+
+      <div class="Analytics-container">
+        <div class="Suggested-content">
+          <h1>Analytics</h1>
+          <p><i class="fa-solid fa-eye"></i> Private to You</p>
+        </div>
+
+        <div class="analytics-content-container">
+<!-- content 1 -->
+          <div class="analytics-content">
+            <i class="fa-solid fa-person"></i>
+            <a href="">10 Profile Views</a>
+            <p>Discover who's viewed your profile.</p>
+          </div>
+<!-- content 2 -->
+           <div class="analytics-content">
+            <i class="fa-solid fa-chart-simple"></i>
+            <a href="">1400 post impressions</a>
+            <p>Check out who's engaging with your posts.Check out who's engagin</p>
+            <p style=" font-size: 10px; color: black;">Past 7 Days</p>
+          </div>
+<!-- content 3-->
+            
+          <div class="analytics-content">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <a href="">1 search appearance</a>
+            <p>See how often you appear in search results.</p>
+          </div>
+      </div>
+      <button class="button">Show All Analytics <i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+
+
+<!-- activity-section -->
+      <div class="activity-section">
+    <div class="activity-header">
+        <h2>Activity</h2>
+        <p>22 followers</p>
+        <button class="create-post-btn">Create a post</button>
+    </div>
+
+    <div class="tabs">
+        <button class="active">Posts</button>
+        <button>Comments</button>
+        <button>Videos</button>
+    </div>
+
+    <div class="posts-slider">
+        <!-- Card 1 -->
+        <div class="post-card">
+            <div class="post-header">
+                <img src="profile.jpeg" alt="">
+                <div>
+                    <h4>Muhammad Zain • You</h4>
+                    <p>Student at Memon Industrial & Technical Institute</p>
+                    <p class="time">1d · 🌐</p>
+                </div>
+            </div>
+
+            <p class="post-text">
+                It’s been a while since I’ve completed my Matric at Kids Heaven School, 
+                but I wanted to share this update with everyone.
+            </p>
+
+            <img src="matric.png" class="post-img" />
+
+            <p class="caption">Celebrating an Educational Milestone</p>
+
+            <div class="actions">
+                <i class="fa-solid fa-thumbs-up"></i>
+                <i class="fa-solid fa-message"></i>
+                <i class="fa-solid fa-arrow-up"></i>
+                <i class="fa-solid fa-link"></i>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="post-card">
+            <div class="post-header">
+                <img src="profile.jpeg" alt="">
+                <div>
+                    <h4>Muhammad Zain • You</h4>
+                    <p>Student at Memon Industrial & Technical Institute</p>
+                    <p class="time">1d · 🌐</p>
+                </div>
+            </div>
+
+            <p class="post-text">
+                It’s been a while since I started my role at FCC as a Fiber Optic Splicer,
+                but I wanted to share this update with everyone.
+            </p>
+
+            <img src="fiber.jpeg" class="post-img" />
+
+            <p class="caption">Starting a New Position</p>
+
+            <div class="actions">
+                <i class="fa-solid fa-thumbs-up"></i>
+                <i class="fa-solid fa-message"></i>
+                <i class="fa-solid fa-arrow-up"></i>
+                <i class="fa-solid fa-link"></i>
+            </div>
+        </div>
+    </div>
+
+    <div class="show-all">
+        <a href="#">Show all posts →</a>
+    </div>
+</div>
+
+
+
+<div class="section-card">
+    <div class="section-header">
+        <h3>Education</h3>
+        <div class="icons">
+            <span>＋</span>
+            <span>✎</span>
+        </div>
+    </div>
+
+    <div class="edu-item">
+        <img src="mit.jpeg" alt="">
+        <div class="edu-info">
+            <h4>Memon Insdustrial & Tecnical Institute</h4>
+            <p class="degree">Software Engneering, Computer Science</p>
+            <p class="year">2025</p>
+        </div>
+    </div>
+
+    <div class="edu-item">
+        <img src="mit.jpeg" alt="">
+        <div class="edu-info">
+            <h4>Miti</h4>
+            <p class="degree">Computer Science</p>
+            <p class="year">Sep 2023 - Nov 2027</p>
+        </div>
+    </div>
+
+    <div class="show-link">
+        <a href="#">Show all 3 educations →</a>
+    </div>
+</div>
+
+
+<!-- Skills -->
+
+<div class="section-card">
+    <div class="section-header">
+        <h3>Skills</h3>
+        <div class="icons">
+            <span>＋</span>
+            <span>✎</span>
+        </div>
+    </div>
+
+    <div class="skill-item">
+        <p>Fiber Optic Cable</p>
+    </div>
+
+    <div class="skill-item">
+        <p>Cable Networks</p>
+    </div>
+
+    <div class="show-link">
+        <a href="#">Show all 8 skills →</a>
+    </div>
+</div>
+
     </div><!--main Profile div End-->
+
+
+
+
     <!-- profile-right -->
+     <div class="content-right">
     <div class="profile-right">
       <div class="profile-right-lan">
         <div class="lan">
@@ -124,9 +310,87 @@
         </div>
 
       </div>
-
       <img src="right .png" alt="" width="300px" height="350px" style="border-radius: 10px;">
     </div>
+
+
+    <div class="viewers-box">
+    <h3>Who your viewers also viewed</h3>
+    <p class="private">👁️ Private to you</p>
+
+    <div class="viewer-card">
+        <img src="profile.jpeg" alt="profile">
+        <div>
+            <h4>Creative Designer at Fiverr</h4>
+            <button>View</button>
+        </div>
+    </div>
+
+    <div class="viewer-card">
+        <img src="profile.jpeg" alt="profile">
+        <div>
+            <h4>User Experience Designer in the...</h4>
+            <button>View</button>
+        </div>
+    </div>
+
+    <div class="viewer-card">
+        <img src="profile.jpeg" alt="profile">
+        <div>
+            <h4>Someone at eDev Technologies</h4>
+            <button>View</button>
+        </div>
+    </div>
+
+    <div class="viewer-card">
+        <img src="profile.jpeg" alt="profile">
+        <div>
+            <h4>Someone at Allama Iqbal Open University</h4>
+            <button>View</button>
+        </div>
+    </div>
+</div>
+
+<br><br>
+
+    <div class="viewers-box">
+    <h3>Who your viewers also viewed</h3>
+    <p class="private">👁️ Private to you</p>
+
+    <div class="viewer-card">
+        <img src="profile.jpeg" alt="profile">
+        <div>
+            <h4>Creative Designer at Fiverr</h4>
+            <button>View</button>
+        </div>
+    </div>
+
+    <div class="viewer-card">
+        <img src="profile.jpeg" alt="profile">
+        <div>
+            <h4>User Experience Designer in the...</h4>
+            <button>View</button>
+        </div>
+    </div>
+
+    <div class="viewer-card">
+        <img src="profile.jpeg" alt="profile">
+        <div>
+            <h4>Someone at eDev Technologies</h4>
+            <button>View</button>
+        </div>
+    </div>
+
+    <div class="viewer-card">
+        <img src="profile.jpeg" alt="profile">
+        <div>
+            <h4>Someone at Allama Iqbal Open University</h4>
+            <button>View</button>
+        </div>
+    </div>
+</div>
+  <img src="right .png" alt="" width="400px" height="350px" style="border-radius: 10px; margin: 30px 10px;">
+  </div>
   </div>
 </body>
 
